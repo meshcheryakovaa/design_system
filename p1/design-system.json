@@ -1,0 +1,45 @@
+{
+  "name": "P–1",
+  "version": "1.0.0",
+  "repository": "meshcheryakovaa/design_system",
+  "paths": "repository-root",
+  "stylesheet": "p1/P1.css",
+  "scope": ".p1",
+  "guide": "p1/index.html",
+  "instructions": "AGENTS.md",
+  "example": "p1/start.html",
+  "documentation": "p1/README.md",
+  "tokens": {
+    "--p1-bg": "#090909",
+    "--p1-surface": "#0e0e0e",
+    "--p1-text": "#eee",
+    "--p1-muted": "#999",
+    "--p1-line": "#ffffff19",
+    "--p1-foil": "linear-gradient(125deg,#87d9ff,#ffd691,#f9aacc,#81e8db)",
+    "--p1-pad": "clamp(16px,1.8vw,30px)",
+    "--p1-font": "Arial,sans-serif",
+    "--p1-mono": "monospace"
+  },
+  "components": {
+    "frame": "<div class=\"p1-frame\"></div>",
+    "stage": "<section class=\"p1-stage\"></section>",
+    "passport": "<aside class=\"p1-passport\"></aside>",
+    "code": "<h1 class=\"p1-code\">P–1 <span>07</span></h1>",
+    "meta": "<span class=\"p1-meta\">Рис. 01</span>",
+    "copy": "<p class=\"p1-copy\">Описание</p>",
+    "item": "<button class=\"p1-item\" type=\"button\" aria-pressed=\"true\">01 / Деталь</button>",
+    "button": "<button class=\"p1-button\" type=\"button\">Сбросить</button>",
+    "range": "<input class=\"p1-range\" type=\"range\" aria-label=\"Амплитуда\">"
+  },
+  "states": [
+    ".p1-item[aria-pressed=true]",
+    ":focus-visible",
+    ".p1-button:hover"
+  ],
+  "rules": [
+    "Внутри .p1-frame размести .p1-stage и .p1-passport в порядке 68/32",
+    "До 950 px одна колонка",
+    "Градиент только для выбранного элемента",
+    "Используй P1.css без глобальных стилей эталона"
+  ]
+}

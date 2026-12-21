@@ -1,0 +1,94 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P–1 · Устройство колонки</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090909;color:#eee;font:14px Arial,sans-serif;--line:#ffffff19;--muted:#999;--foil:linear-gradient(125deg,#87d9ff,#ffd691,#f9aacc,#81e8db)}body:after{content:'';position:fixed;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h170v170H0z'/%3E%3C/svg%3E");opacity:.085}
+main{width:min(88%,1300px);margin:max(7vh,calc((100svh - min(41vw,605px))/2)) auto 5vh;position:relative;background:#0e0e0e;display:grid;grid-template-columns:68% 32%;border:1px solid var(--line)}
+main:before,main:after{content:'';position:absolute;pointer-events:none;border:solid var(--line)}main:before{inset:-50vh -1px -5vh;border-width:0 1px}main:after{inset:-1px calc((100% - 99vw)/2);border-width:1px 0}
+section,aside{padding:clamp(16px,1.8vw,30px);position:relative;display:flex;flex-direction:column}aside{border-left:1px solid var(--line)}small,label,summary,h3{font:11px monospace;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}header,footer,button,nav{display:flex;align-items:center;gap:12px}header{font-size:clamp(52px,5.6vw,86px);letter-spacing:-.08em;line-height:.96;padding-bottom:18px;border-bottom:1px solid var(--line)}header small{color:white;font-size:10px}#num{margin-left:auto}h3{color:#ddd;margin:19px 0 7px}p{color:#aaa;line-height:1.5;margin:6px 0;font-size:13px}button{background:none;color:inherit;border:1px solid #ffffff40;padding:9px 13px;font:12px Arial;cursor:pointer;justify-content:center}button:hover,button:focus-visible{background:#eee;color:#111}#list button{width:100%;border:solid var(--line);border-width:1px 0 0;justify-content:start;padding:clamp(8px,.86vw,14px) 0;font-size:14px;color:#ccc;position:relative}#list button:hover,#list button.on{background:#ffffff07;color:white}i{font:11px monospace;color:#888}em{margin-left:auto;color:#999;font:12px Arial}.on:before,h2:before{content:'';position:absolute;left:calc(-1 * clamp(16px,1.8vw,30px));width:3px;height:100%;background:var(--foil)}h2{position:relative;font-size:28px;font-weight:400;margin:24px 0 5px}
+canvas{width:100%;height:100%;position:absolute;touch-action:none}article{position:relative;flex:1;min-height: min(30vw,440px)}footer{font-size:11px;color:#999;min-height:36px}footer button{color:white}input{min-width:40px;flex:1;appearance:none;background:repeating-linear-gradient(90deg,#666 0 1px,transparent 1px 5%) center/100% 7px no-repeat,linear-gradient(#aaa,#aaa) center/100% 1px no-repeat;height:28px;cursor:ew-resize}input::-webkit-slider-thumb{appearance:none;background:white;width:2px;height:23px}output{width:24px;color:white;font:12px monospace}nav{margin-top:auto;padding-top:24px;gap:6px}nav button:first-child{margin-right:auto}nav button{padding:9px}#hint{text-align:center;color:#aaa;font-size:12px;line-height:36px}[hidden]{display:none!important}
+details{width:min(88%,1300px);margin:auto auto 60px}summary{cursor:pointer;padding:12px 0}summary:hover{color:white}.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:12px 0}.swatch{height:12px;background:var(--foil)}b{font-weight:400;color:white}
+@media(max-width:950px){main{grid-template-columns:1fr;margin-top:5vh}article{min-height:43vw}aside{border:0;border-top:1px solid var(--line)}.notes{grid-template-columns:1fr;gap:0}footer span{display:none}}@media(max-width:600px){main,details{width:94%}article{min-height:65vw}section{padding:12px}footer{gap:7px}nav button{font-size:11px;padding:8px}main:after{display:none}}
+</style>
+<main><section><label id="fig"></label><article><canvas aria-label="Объёмная модель колонки P–1"></canvas></article><footer><button id="toggle"></button><span>В сборе</span><input aria-label="Степень разборки" type="range" min="0" max="100" value="0"><span>Разобрано</span><output>0</output></footer><div id="hint" hidden>Тяните для вращения · Двойной щелчок для сброса · Esc для выхода</div></section>
+<aside><header>P-1<small>Карманная<br>колонка</small><div id="num">07</div></header><div id="info"></div><nav hidden></nav></aside></main>
+<details><summary>Разбор дизайн-системы и механики</summary><div class="notes">
+<div><h3>01 / Композиция</h3><p>Экран устроен как лист технического атласа. Тонкие направляющие продолжают границы панелей. Слева модель занимает 68% ширины, справа остаётся постоянная колонка описания. На узком экране паспорт уходит под модель.</p><p>Крупные P-1 и 07 читаются первыми. В общем виде число обозначает количество частей, в карточке — номер детали. Подписи набраны моноширинным шрифтом 11 px, основной текст — Arial 13–14 px.</p></div>
+<div><h3>02 / Материал и цвет</h3><div class="swatch"></div><p>На фоне #090909 видны полупрозрачные границы и мелкое зерно. Контуры толщиной около 1 px отделяют тёмные плоскости друг от друга. Пунктир показывает направление разборки.</p><p>При наведении цвет появляется только на выбранной детали и у соответствующей строки. В крупном плане градиент смещается при вращении, имитируя переливчатое покрытие.</p></div>
+<div><h3>03 / Сценарий ролика</h3><p><b>00–02 с</b> · Собранная колонка. <b>02–06 с</b> · Ползунок разводит компоненты, появляются выноски. <b>06–08 с</b> · Выбор из списка. <b>08–14 с</b> · Вращение платы и переход к аккумулятору. <b>14–16 с</b> · Возврат к сборке.</p><p>В примере Canvas проецирует объёмные детали без перспективного уменьшения. Координата каждой части меняется линейно между двумя положениями. Кнопка плавно меняет тот же параметр, что и ползунок. Геометрия, цвета и характеристики приблизительны.</p></div></div></details>
+<script>
+const $=s=>document.querySelector(s),cv=$('canvas'),c=cv.getContext('2d'),slider=$('input'),nav=$('nav'),info=$('#info'),fig=$('#fig'),toggle=$('#toggle'),fmt=n=>String(n).padStart(2,'0')
+const data=[
+['Решётка','Сталь, 0,8 мм','Перфорированный лист защищает мембрану от ударов. Отверстия пропускают звук, а скруглённые края повторяют форму корпуса.'],
+['Динамик','45 мм, 8 Вт','Катушка приводит в движение мембрану. Гибкий подвес позволяет ей смещаться вдоль оси и возвращаться в исходное положение.'],
+['Рамка','PA66-GF30','Удерживает динамик по центру. Четыре отверстия служат для крепления рамки к корпусу.'],
+['Аккумулятор','2 600 мА·ч','Плоский элемент питает электронику и усилитель. Контактная группа расположена на верхней кромке.'],
+['Плата','BT 5.4, класс D','Принимает аудиосигнал по Bluetooth, управляет зарядкой и усиливает сигнал для динамика.'],
+['Корпус','Алюминий 6063','Объединяет узлы в одном объёме. Верхняя грань несёт органы управления и крепление для петли.'],
+['Петля','Вторичный ПЭТ','Текстильная лента проходит через проушину на корпусе. За неё колонку можно подвесить или переносить.']]
+let t=0,sel=-1,hot=-1,a=.68,b=.38,W,H,S,areas=[],drag,anim,zoom=1
+function highlight(i){hot=i;document.querySelectorAll('#list button').forEach((e,j)=>e.classList.toggle('on',i===j));draw()}
+function show(i){
+cancelAnimationFrame(anim);sel=i;hot=-1;a=.68;b=.38;zoom=1
+$('#num').textContent=fmt(i<0?7:i+1);nav.hidden=$('#hint').hidden=i<0;$('footer').hidden=i>=0
+if(i<0){
+info.innerHTML='<h3>Обзор</h3><p>Семь деталей карманной колонки. Раздвиньте их ползунком или выберите любую часть, чтобы рассмотреть её со всех сторон.</p><h3>Детали</h3><div id="list"></div>'
+data.forEach(([n,m],j)=>{let e=document.createElement('button');e.innerHTML='<i>'+fmt(j+1)+'</i>'+n+'<em>'+m+'</em>';e.onmouseenter=e.onfocus=()=>highlight(j);e.onmouseleave=e.onblur=()=>highlight(-1);e.onclick=()=>show(j);$('#list').append(e)})
+}else{
+let [n,m,d]=data[i];info.innerHTML='<h2>'+n+'</h2><p>'+m+'</p><h3>Назначение</h3><p>'+d+'</p><h3>Положение в сборке</h3><p>'+(data[i+1]?.[0]||'Снаружи')+'　→　<b>'+n+'</b>　→　'+(data[i-1]?.[0]||'Снаружи')+'</p>'
+nav.innerHTML='<button>← Назад</button><button>← '+data[(i+6)%7][0]+'</button><button>'+data[(i+1)%7][0]+' →</button>'
+nav.children[0].onclick=()=>{show(-1);move(0)};nav.children[1].onclick=()=>show((i+6)%7);nav.children[2].onclick=()=>show((i+1)%7)
+let start=performance.now();function enter(now){zoom=.78+.22*(1-(1-Math.min(1,(now-start)/350))**3);draw();if(zoom<1)anim=requestAnimationFrame(enter)}anim=requestAnimationFrame(enter)
+}resize()}
+function move(end){cancelAnimationFrame(anim);let begin=t,start=performance.now();function step(now){let u=Math.min(1,(now-start)/1100);t=begin+(end-begin)*u*u*(3-2*u);draw();if(u<1)anim=requestAnimationFrame(step)}anim=requestAnimationFrame(step)}
+toggle.onclick=()=>move(t>.5?0:1);slider.oninput=()=>{cancelAnimationFrame(anim);t=slider.value/100;draw()}
+function resize(){let r=cv.getBoundingClientRect();W=r.width;H=r.height;let D=Math.min(devicePixelRatio,2);cv.width=W*D;cv.height=H*D;c.setTransform(D,0,0,D,0,0);draw()}
+new ResizeObserver(resize).observe(cv)
+function draw(){
+c.clearRect(0,0,W,H);areas=[];let detail=sel>=0
+fig.textContent='FIG. '+(detail?fmt(sel+1)+' / '+data[sel][0]:t>.01?'00 / Разнесённый вид':'00 / В сборе')
+slider.value=Math.round(t*100);$('output').value=slider.value;toggle.textContent=t>.5?'✣　Собрать':'✣　Разобрать'
+let ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b)
+S=detail?Math.min(W/320,H/315)*[1.16,1.65,1.16,1.58,1.24,1,2.4][sel]*zoom:Math.min(W/(410+370*t),H/(386+45*t))
+let proj=(x,y,z)=>[W/2+(detail?0:42*t*S)+S*(x*ca+z*sa),H/2+S*(y*cb-x*sa*sb+z*ca*sb)+(detail?0:20*S*(1-t))]
+let centers=[],outline=detail?'#28242a':'#d5d4d7'
+function line(p,q,color='#777',dash=[]){c.save();c.beginPath();c.setLineDash(dash);c.moveTo(...p);c.lineTo(...q);c.strokeStyle=color;c.lineWidth=.75;c.stroke();c.restore()}
+if(!detail&&t>.3)for(let y of [-83,83])line(proj(0,y,-240*t),proj(0,y,258*t),'#555',[3,4])
+for(let i=6;i>=0;i--){
+if(detail&&i!==sel)continue;
+let z=detail?0:[45,32,17,-2,-21,14,-22][i]*(1-t)+[280,164,45,-96,-197,-327,-520][i]*t
+let X=detail?0:i===6?-38:0,Y=detail?0:i===6?-146+164*t:-z*.18*t
+let P=(x,y,d)=>proj(X+x,Y+y,z+d)
+let g=c.createLinearGradient(-90,-100+45*sa,85,110+55*sb)
+;['#80cbed','#facda0','#f4e3a7','#efaacb','#8adbd7','#89bcee'].forEach((v,j)=>g.addColorStop(j/5,v))
+let face=detail||hot===i?g:'#19191c',side=detail?'#827c79':'#242427'
+function box(x,y,w,h,r,d,depth,fill=face,hole=0,record=false){
+let sign=ca*cb>=0?1:-1
+function plane(D,f,edge){let p=P(x,y,D);c.save();c.transform(S*ca,-S*sa*sb,0,S*cb,...p);let path=new Path2D();path.roundRect(-w/2,-h/2,w,h,r);if(hole)path.roundRect(-hole/2,-(i===6?h-12:hole)/2,hole,i===6?h-12:hole,i===6?12:hole/2)
+if(f){c.fillStyle=f;c.fill(path,'evenodd')}if(edge){c.strokeStyle=outline;c.lineWidth=.95/S;c.stroke(path)}
+if(record&&D===d){let q=new Path2D();q.addPath(path,new DOMMatrix([S*ca,-S*sa*sb,0,S*cb,...p]));areas.push([i,q])}c.restore()}
+if(depth){plane(d-sign*depth,side,true);for(let k=depth-.6;k>0;k-=.6)plane(d-sign*k,side,false)}
+plane(d,fill,true)}
+let disk=(x,y,r,d,f)=>box(x,y,r*2,r*2,r,d,0,f)
+let h=[212,142,208,110,190,218,101][i]
+centers[i]=P(0,(i%2===0?-1:1)*h/2,0)
+if(i===0){
+box(0,0,150,212,34,0,5,face,0,true)
+c.save();c.transform(S*ca,-S*sa*sb,0,S*cb,...P(0,0,1));c.fillStyle=detail||hot===0?'#423844':'#bcbcc2';c.beginPath()
+for(let j=-13;j<=12;j++)for(let k=-8;k<=8;k++){let x=k*7+(j%2)*3.5,y=j*7;if(Math.hypot(Math.max(0,Math.abs(x)-39),Math.max(0,Math.abs(y)-70))>24||y>76&&Math.abs(x)<18)continue;c.moveTo(x+1.6,y);c.arc(x,y,1.6,0,7)}c.fill();c.restore();box(0,86,26,8,2,1,0,'#1b1b1b')
+}
+if(i===1){box(0,0,96,96,48,-10,18,side);box(0,0,142,142,71,0,8,face,0,true);for(let r of [65,58,53,19])disk(0,0,r,1,r===53&&!detail?'#101012':null)}
+if(i===2){box(0,0,149,208,29,0,13,face,52*2,true);box(0,0,139,198,26,1,0,null);for(let x of [-55,55])for(let y of [-78,78]){disk(x,y,7,1,side);disk(x,y,3,2,'#111')}}
+if(i===3){box(0,0,112,110,5,0,20,face,0,true);box(0,-49,112,12,1,1,1,side);box(18,-60,19,10,1,-6,9);box(0,6,66,40,1,1,0,null)}
+if(i===4){box(0,0,137,190,23,0,5,face,0,true);for(let [x,y,w,h] of [[-13,-20,35,38],[32,-42,17,18],[26,7,26,14],[-46,-22,9,32],[44,56,17,16],[9,89,17,12],[-34,-68,22,6]])box(x,y,w,h,1,6,6,detail?'#55504b':side);box(-13,-20,17,18,1,7,0,face);for(let x of [-39,-27,-15,-3])box(x,40,10,10,5,10,10);for(let x of [-52,52])for(let y of [-79,79])disk(x,y,5,1,side)}
+if(i===5){box(0,0,154,218,36,0,90,face,0,true);box(0,0,142,206,31,1,0,detail?'#373438':'#111113');for(let x of [-10,9,28])box(x,-108,13,5,2,-23,14,side);box(-38,-112,17,13,2,-14,12,side)}
+if(i===6)box(0,0,34,101,17,0,9,face,23,true)
+}
+if(!detail&&t>.63&&W>460){c.save();c.globalAlpha=Math.min(1,(t-.63)*4);c.font='10px monospace';centers.forEach(([x,y],i)=>{let up=i%2===0,yy=up?18:H-19;c.fillStyle=hot===i?'white':'#aaa';let str=fmt(i+1)+' '+data[i][0].toUpperCase(),xx=Math.max(2,Math.min(x-4,W-c.measureText(str).width-2));c.fillText(str,xx,up?11:H-5);line([x,y],[x,yy],hot===i?'white':'#686868');c.fillRect(x-1.5,y-1.5,3,3)});c.restore()}
+cv.style.cursor=detail?drag?'grabbing':'grab':hot>=0?'pointer':'default'}
+function hit(e){let D=cv.width/W;return areas.slice().reverse().find(([i,p])=>c.isPointInPath(p,e.offsetX*D,e.offsetY*D,'evenodd'))?.[0]??-1}
+cv.onpointermove=e=>{if(sel<0){let i=hit(e);if(hot!==i)highlight(i)}else if(drag){a=drag.a+(e.clientX-drag.x)*.012;b=drag.b-(e.clientY-drag.y)*.012;draw()}}
+cv.onpointerdown=e=>{if(sel>=0){drag={x:e.clientX,y:e.clientY,a,b};cv.setPointerCapture(e.pointerId)}}
+cv.onpointerup=cv.onpointercancel=()=>{drag=null;draw()};cv.onpointerleave=()=>highlight(-1)
+cv.onclick=e=>{if(sel<0&&hit(e)>=0)show(hit(e))};cv.ondblclick=()=>{a=.68;b=.38;draw()}
+onkeydown=e=>{if(sel>=0){if(e.key==='Escape')nav.children[0].click();if(e.key==='ArrowRight')nav.children[2].click();if(e.key==='ArrowLeft')nav.children[1].click()}}
+show(-1)
+</script></html>

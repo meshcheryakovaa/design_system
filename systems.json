@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "default": "modul",
+  "paths": "repository-root",
+  "systems": {
+    "modul": {
+      "name": "Модуль",
+      "manifest": "design-system.json",
+      "use": "Светлая техническая графика, формы и каталоги"
+    },
+    "p1": {
+      "name": "P–1",
+      "manifest": "p1/design-system.json",
+      "use": "Тёмный технический атлас, модели и графики"
+    }
+  }
+}

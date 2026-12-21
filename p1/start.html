@@ -1,0 +1,45 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P–1 · Профиль сигнала</title>
+<link rel="stylesheet" href="P1.css">
+<body style="margin:0;background:#090909">
+<main class="p1">
+ <div class="p1-frame">
+  <section class="p1-stage">
+   <h2 class="p1-meta">Рис. 01 / Профиль сигнала</h2>
+   <svg viewBox="0 0 600 260" role="img" aria-label="График выбранного сигнала" style="width:100%;margin:auto">
+    <path d="M0 130H600 M300 0V260" stroke="var(--p1-line)"/>
+    <polyline fill="none" stroke="#eee" stroke-width="2"/>
+   </svg>
+   <label class="p1-meta" for="level">Амплитуда · <output>80</output>%</label>
+   <input class="p1-range" id="level" type="range" value="80">
+  </section>
+  <aside class="p1-passport">
+   <h1 class="p1-code">P–1 <span>01</span></h1>
+   <p class="p1-copy" aria-live="polite">Гармонический сигнал</p>
+   <button class="p1-item" aria-pressed="true">01 / Синусоида</button>
+   <button class="p1-item" aria-pressed="false">02 / Затухание</button>
+   <button class="p1-button" style="margin-top:24px">Сбросить</button>
+  </aside>
+ </div>
+</main>
+<script>
+const level=document.querySelector('#level'), items=document.querySelectorAll('.p1-item')
+let mode=0
+function draw(){
+ document.querySelector('output').value=level.value
+ const points=Array.from({length:601},(_,x)=>[x,130-level.value*Math.sin(x*Math.PI/75)*Math.exp(-mode*x/230)])
+ document.querySelector('polyline').setAttribute('points',points.join(' '))
+}
+function select(i){
+ mode=i
+ items.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ document.querySelector('h1 span').textContent='0'+(i+1)
+ document.querySelector('p').textContent=i?'Затухающие колебания':'Гармонический сигнал'
+ draw()
+}
+items.forEach((b,i)=>b.onclick=()=>select(i))
+level.oninput=draw
+document.querySelector('.p1-button').onclick=()=>{level.value=80;select(0)}
+draw()
+</script></body></html>
