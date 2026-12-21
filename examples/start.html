@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Модуль · Пример</title>
+<link rel="stylesheet" href="../Modul.css">
+<body class="modul" style="margin:0">
+<main style="max-width:960px;margin:auto;padding:5%">
+  <b class="logo">LAB / 01</b>
+  <h1 class="title">Измерения</h1>
+  <div class="modules">
+    <article class="card"><span class="tag">Серия 04</span><h2>Расход воды</h2><span class="meta">12 опытов</span></article>
+    <form class="card">
+      <label>Название серии<br><input class="field" name="series" required maxlength="60" value="Расход воды" pattern=".*\S.*"></label>
+      <p><button class="btn primary">Применить</button> <button type="reset" class="btn">Сбросить</button></p>
+    </form>
+  </div>
+  <p class="panel" role="status">Изменения действуют до перезагрузки страницы.</p>
+</main>
+<script>
+const form = document.querySelector('form')
+function show(title, status) {
+  document.querySelector('h2').textContent = title
+  document.querySelector('[role=status]').textContent = status
+}
+form.onsubmit = event => {
+  event.preventDefault()
+  show(form.elements.series.value.trim(), 'Название обновлено на этой странице')
+}
+form.onreset = () => show(form.elements.series.defaultValue, 'Исходное название восстановлено')
+</script></body></html>

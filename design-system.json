@@ -1,0 +1,50 @@
+{
+  "name": "Модуль",
+  "version": "1.0.0",
+  "repository": "meshcheryakovaa/design_system",
+  "stylesheet": "Modul.css",
+  "scope": ".modul",
+  "guide": "index.html",
+  "instructions": "AGENTS.md",
+  "example": "examples/start.html",
+  "tokens": {
+    "--paper": "#EAE6E3",
+    "--surface": "#FAF8F5",
+    "--ink": "#17161C",
+    "--signal": "#E4532B",
+    "--action": "#B63614",
+    "--muted": "#59545A",
+    "--line": "#807A7A",
+    "--error": "#A32339",
+    "--ok": "#176451",
+    "--step": "4px",
+    "--radius": "5px",
+    "--mono": "'SFMono-Regular',Consolas,'Liberation Mono',monospace",
+    "--display": "'Montserrat','Arial Black','Open Sans',Arial,sans-serif"
+  },
+  "components": {
+    "logo": "<b class=\"logo\">LAB / 01</b>",
+    "tag": "<span class=\"tag\">Серия 04</span>",
+    "title": "<h1 class=\"title\">Измерения</h1>",
+    "meta": "<span class=\"meta\">12 опытов</span>",
+    "panel": "<div class=\"panel\" role=\"status\">Данные сохранены</div>",
+    "btn": "<button type=\"submit\" class=\"btn primary\">Сохранить</button>",
+    "field": "<label>Название <input class=\"field\" name=\"title\" required></label>",
+    "card": "<article class=\"card\">Образец 01</article>",
+    "modules": "<div class=\"modules\"><div class=\"card\">А</div><div class=\"card\">Б</div></div>",
+    "grid": "<div class=\"grid\">Схема</div>"
+  },
+  "states": [
+    ".btn.primary",
+    ".btn:disabled",
+    ".btn[aria-pressed=true]",
+    ".field[aria-invalid=true]",
+    ":focus-visible"
+  ],
+  "rules": [
+    "Один основной призыв к действию на блок",
+    "--signal для графики, --action для текста и кнопок",
+    "Сетка только для схем",
+    "Статус подписывать словами"
+  ]
+}

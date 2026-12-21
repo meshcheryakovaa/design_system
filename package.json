@@ -1,0 +1,17 @@
+{
+  "name": "@meshcheryakovaa/design-system",
+  "version": "1.0.0",
+  "private": true,
+  "style": "Modul.css",
+  "files": [
+    "Modul.css",
+    "design-system.json",
+    "AGENTS.md",
+    "cover.svg",
+    "examples",
+    "index.html"
+  ],
+  "scripts": {
+    "test": "node check.mjs"
+  }
+}

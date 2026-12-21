@@ -1,0 +1,25 @@
+.modul{
+ --paper:#EAE6E3;--surface:#FAF8F5;--ink:#17161C;--signal:#E4532B;--action:#B63614;--muted:#59545A;--line:#807A7A;--error:#A32339;--ok:#176451;
+ --step:4px;--radius:5px;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;--display:'Montserrat','Arial Black','Open Sans',Arial,sans-serif;
+ font:16px/1.5 Arial,sans-serif;background:var(--paper);color:var(--ink)}
+.modul *{box-sizing:border-box}
+.modul .grid{background-image:linear-gradient(#17161c0a 1px,transparent 1px),linear-gradient(90deg,#17161c0a 1px,transparent 1px);background-size:20px 20px}
+.modul .title{font:900 clamp(32px,5vw,72px)/1 var(--display);letter-spacing:-.045em;text-transform:uppercase;margin:12px 0}
+.modul .meta,.modul .tag{font:bold 13px/1.4 var(--mono);letter-spacing:.03em;text-transform:uppercase}
+.modul .tag{display:inline-block;background:var(--action);color:white;padding:4px 9px;border-radius:3px}
+.modul .panel{background:var(--ink);color:white;border-left:4px solid var(--signal);padding:16px;border-radius:0 var(--radius) var(--radius) 0}
+.modul .panel .meta{color:#FFC3B2}
+.modul .btn,.modul .field{font:600 16px/1.25 Arial,sans-serif;min-height:44px;padding:11px 16px;border:1px solid var(--ink);border-radius:var(--radius);background:var(--surface);color:var(--ink);max-width:100%}
+.modul .field{font-weight:400;border-color:var(--line)}
+.modul .field[aria-invalid=true]{border:2px solid var(--error)}
+.modul .btn{cursor:pointer;transition:background .16s}
+.modul .btn.primary,.modul .btn[aria-pressed=true]{background:var(--action);border-color:var(--action);color:white}
+.modul .btn:hover:enabled{background:var(--ink);color:white}
+.modul .btn:active:enabled{transform:translateY(1px)}
+.modul .btn:disabled{background:#D8D4D1;color:var(--muted);border-color:var(--line);cursor:default}
+.modul :focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px white}
+@media(prefers-reduced-motion:reduce){.modul .btn{transition:none}.modul .btn:active:enabled{transform:none}}
+.modul .card{padding:clamp(16px,3vw,24px);background:var(--surface);border:1px solid #17161c44;border-radius:var(--radius);overflow-wrap:anywhere;min-width:0}
+.modul .modules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.modul .title{overflow-wrap:anywhere}
+.modul .logo{display:inline-block;background:var(--ink);color:white;padding:6px 12px;border-left:5px solid var(--signal);font:900 16px/1.5 var(--display)}
